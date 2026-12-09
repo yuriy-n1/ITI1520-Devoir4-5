@@ -1,0 +1,1 @@
+J'ai utilisé Claude pour vérifier si toutes les exigences étaient remplies. Claude m'a signalé que j'avais oublié d'inclure le nom du joueur (Humain) dans affiche_cartes et de prévoir un cas qui retourne False dans __eq__. J'ai corrigé ces erreurs moi-même.
