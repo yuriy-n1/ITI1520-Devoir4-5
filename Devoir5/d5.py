@@ -1,4 +1,8 @@
 #Question 1
+"""Cette fonction dessine recursivement une pyramide/triangle des apostrophes * avec le montant n de lignes  
+"""
+#triangle contrat de type: (int) -> None
+
 def triangle(n):
     if n < 1:
         return
@@ -6,9 +10,10 @@ def triangle(n):
         triangle(n-1)
         print("*"*n)
 
-
-
 #Question 2
+"""Cette fonction dessine recursivement une pyramide/triangle des apostrophes * avec le montant n de lignes, et apres la même triangle en inverse
+"""
+#etoiles contrat de type: (int) -> None
 def etoiles(n):
     if n < 1:
         return
@@ -18,6 +23,9 @@ def etoiles(n):
         print("*"*n)
 
 #Question 3
+"""Cette fonction prend une liste et comme deuxième paramètre le nombre des éléments de la liste, et retourne le produit des éléments positifs (> 0).
+"""
+#prodListePos_rec contrat de type: ([], int) -> int
 def prodListePos_rec(liste, n):
     if n < 1:
         return 1
@@ -29,6 +37,9 @@ def prodListePos_rec(liste, n):
 
         return prod
 
+"""Cette fonction prend une liste, et retourne le produit des éléments positifs (> 0).
+"""
+#prodLRec1 contrat de type: ([]) -> int
 def prodLRec1(liste):
     if len(liste) == 0:
         return 1
