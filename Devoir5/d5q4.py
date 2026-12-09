@@ -117,15 +117,14 @@ class Joueur(object):
         '''(Joueur, str)-> None
         constructeur qui initialise le nom du joueur avec la chaine des caracteres joueur
         et la liste de cartes avec liste vide'''
-
-        # A COMPLETER
+        self.joueur = joueur
+        self.main=[]
 
 
     def ajoute_carte(self, carte):
         '''(Joueur, Carte) -> None
         ajoute une carte a la liste main'''
-        
-        # A COMPLETER
+        self.main.append(carte)
 
 
     def affiche_cartes(self):
@@ -133,34 +132,33 @@ class Joueur(object):
         (Joueur) -> None
         Affiche le nom et les éléments de la main du joueur séparées par d'espaces
         '''
+        print(self.joueur + " :", end=" ")
+        for carte in self.main:
+            print(carte, end=" ")
+        print()
 
-        # A COMPLETER
-
-        
 
     def remove_carte(self, carte):
         '''(Joueur, Carte) -> None
         elimine une carte de la liste self.main'''
-
-       # A COMPLETER
-
+        self.main.remove(carte)
        
       
     def __eq__(self, autre):
         '''(Joueur,Joueur)->bool
         retourne True si les main ont les meme cartes
         dans la meme ordre'''
-
-        # A COMPLETER
+        if self.main == autre.main:
+            return True
+        else:
+            return False
         
 
     def __repr__(self):
         '''
         (Joueur) -> str
         retourne une representation de l'objet de classe Joueur'''
-
-        # A COMPLETER
-
+        return 'Main('+str(self.main)+')'
         
 
     def elimine_paires(self):
